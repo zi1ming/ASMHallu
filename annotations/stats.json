@@ -1,0 +1,76 @@
+{
+  "avhbench": {
+    "dataset": "avhbench",
+    "n_items": 6408,
+    "n_statements": 19191,
+    "n_negative_answers": 19291,
+    "negative_type_counts": {
+      "SRC+": 6185,
+      "SRC-": 5679,
+      "REL": 2555,
+      "TGT": 4051,
+      "CER": 821
+    },
+    "single_fault_pairs": {
+      "n_pairs": 12243,
+      "by_type": {
+        "SRC+": 3786,
+        "SRC-": 3640,
+        "REL": 1575,
+        "CER": 481,
+        "TGT": 2761
+      }
+    },
+    "modality_status_counts": {
+      "visual:observed": 11602,
+      "audio:not_observed": 2277,
+      "audio:observed": 9095,
+      "visual:not_observed": 1672,
+      "audio:possible": 408,
+      "visual:possible": 314
+    },
+    "by_task": {
+      "Video-driven Audio Hallucination": 2290,
+      "Audio-driven Video Hallucination": 1136,
+      "AV Matching": 1876,
+      "AV Captioning": 1106
+    }
+  },
+  "cmm": {
+    "dataset": "cmm",
+    "n_items": 2400,
+    "n_statements": 5247,
+    "n_negative_answers": 6208,
+    "negative_type_counts": {
+      "SRC+": 1123,
+      "SRC-": 1506,
+      "REL": 454,
+      "TGT": 2983,
+      "CER": 142
+    },
+    "single_fault_pairs": {
+      "n_pairs": 4643,
+      "by_type": {
+        "SRC+": 810,
+        "SRC-": 1086,
+        "REL": 245,
+        "CER": 79,
+        "TGT": 2423
+      }
+    },
+    "modality_status_counts": {
+      "visual:observed": 1691,
+      "visual:not_observed": 906,
+      "audio:not_observed": 1042,
+      "visual:unavailable": 684,
+      "audio:observed": 1436,
+      "audio:unavailable": 519,
+      "visual:possible": 111,
+      "audio:possible": 42
+    },
+    "by_task": {
+      "over-reliance_unimodal_priors": 1200,
+      "inter-modality_spurious_correlation": 1200
+    }
+  }
+}

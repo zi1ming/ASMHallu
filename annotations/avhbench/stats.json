@@ -1,0 +1,37 @@
+{
+  "dataset": "avhbench",
+  "n_items": 6408,
+  "n_statements": 19191,
+  "n_negative_answers": 19291,
+  "negative_type_counts": {
+    "SRC+": 6185,
+    "SRC-": 5679,
+    "REL": 2555,
+    "TGT": 4051,
+    "CER": 821
+  },
+  "single_fault_pairs": {
+    "n_pairs": 12243,
+    "by_type": {
+      "SRC+": 3786,
+      "SRC-": 3640,
+      "REL": 1575,
+      "CER": 481,
+      "TGT": 2761
+    }
+  },
+  "modality_status_counts": {
+    "visual:observed": 11602,
+    "audio:not_observed": 2277,
+    "audio:observed": 9095,
+    "visual:not_observed": 1672,
+    "audio:possible": 408,
+    "visual:possible": 314
+  },
+  "by_task": {
+    "Video-driven Audio Hallucination": 2290,
+    "Audio-driven Video Hallucination": 1136,
+    "AV Matching": 1876,
+    "AV Captioning": 1106
+  }
+}
